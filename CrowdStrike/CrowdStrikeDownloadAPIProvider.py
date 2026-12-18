@@ -161,5 +161,6 @@ class CrowdStrikeDownloadAPIProvider(Processor):
         self.env["pathname"] = self.env["output_file"]
 
 if __name__ == "__main__":
-    PROCESSOR = GitHubReleasesInfoProvider()
+    PROCESSOR = CrowdStrikeDownloadAPIProvider()
     PROCESSOR.execute_shell()
+    
