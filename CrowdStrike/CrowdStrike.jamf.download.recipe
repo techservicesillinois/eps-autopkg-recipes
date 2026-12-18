@@ -49,7 +49,7 @@
                 <string>%CLOUD%</string>
             </dict>
             <key>SharedProcessorRepoURL</key>
-            <string>https://github.com/dcoobs/recipes</string>
+            <string>https://github.com/techservicesillinois/eps-autopkg-recipes</string>
         </dict>
     </array>
 </dict>
