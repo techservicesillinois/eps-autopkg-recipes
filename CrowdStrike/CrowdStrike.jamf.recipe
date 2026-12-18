@@ -16,7 +16,7 @@
 		<string>pkg_uploaded == False</string>
 	</dict>
 	<key>MinimumVersion</key>
-	<string>0.6.1</string>
+	<string>3.0.0</string>
 	<key>ParentRecipe</key>
 	<string>com.github.eps-autopkg-recipes.jamf.pkg.CrowdStrike</string>
 	<key>Process</key>
