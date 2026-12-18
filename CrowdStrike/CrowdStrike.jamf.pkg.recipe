@@ -12,7 +12,7 @@
         <string>FalconSensorMacOS</string>    
     </dict>
     <key>MinimumVersion</key>
-    <string>0.3.1</string>
+    <string>3.0.0</string>
     <key>ParentRecipe</key>
     <string>com.github.eps-autopkg-recipes.jamf.download.CrowdStrike</string>
     <key>Process</key>
