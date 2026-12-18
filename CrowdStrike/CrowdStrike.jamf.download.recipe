@@ -34,7 +34,7 @@
         </dict>
         <dict>
             <key>Processor</key>
-            <string>com.github.dcoobs.recipes.CrowdStrike/CrowdStrikeDownloadAPIProvider</string>
+            <string>com.github.eps-autopkg-recipes.jamf.download.CrowdStrike/CrowdStrikeDownloadAPIProvider</string>
             <key>Arguments</key>
             <dict>
                 <key>client_id</key>
